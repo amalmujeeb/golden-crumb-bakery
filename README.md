@@ -24,6 +24,18 @@ The React application uses Bootstrap 5, React Router, Swiper and SweetAlert2. Cu
 
 PHPMailer notification workflows are implemented for customer registration, order placement (with invoice PDF), order status updates and customer cancellations. The local `.env` still needs an SMTP host and app password before emails can be delivered; failures are stored in the notifications table and do not undo an order.
 
-The database sample includes five demo customers with contact information. Their reserved `example.test` addresses cannot receive real mail; all five demo logins use `DemoCustomer2026!`.
+## Demo customer logins
+
+These five sample accounts are included for local demonstrations. They use reserved `.test` email addresses, so they cannot receive mail. The shared demo password is `DemoCustomer2026!`.
+
+| Customer | Login email |
+|---|---|
+| Ayesha Nizam | `ayesha.nizam@example.test` |
+| Kasun Silva | `kasun.silva@example.test` |
+| Nadeesha Perera | `nadeesha.perera@example.test` |
+| Maya Fernando | `maya.fernando@example.test` |
+| Rifka Majeed | `rifka.majeed@example.test` |
+
+Admin accounts are not seeded with a public default password. Create the admin locally using `docs/installation.md`; this keeps an admin password out of the public repository.
 
 See `docs/` for API, architecture, component integration, team contribution and integration test plans. GitHub member identities and SMTP credentials were not supplied; no email delivery is claimed.
