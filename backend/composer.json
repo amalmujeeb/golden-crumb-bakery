@@ -1,0 +1,7 @@
+{
+  "name": "golden-crumb/bakery-api",
+  "description": "Golden Crumb bakery REST API",
+  "type": "project",
+  "require": {"php": ">=8.1", "dompdf/dompdf": "^3.1", "phpmailer/phpmailer": "^6.9", "vlucas/phpdotenv": "^5.6"},
+  "autoload": {"psr-4": {"GoldenCrumb\\": "src/"}}
+}
