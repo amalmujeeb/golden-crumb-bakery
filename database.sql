@@ -125,4 +125,23 @@ INSERT INTO products(category_id,name,slug,description,price,stock,image_url,is_
 (3,'Country Sourdough Loaf','country-sourdough-loaf','Slow-fermented crusty loaf with a tender, open crumb.',950.00,18,'https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=900&q=85',1),
 (4,'Butter Croissants','butter-croissants','Flaky, all-butter croissants baked golden each morning.',780.00,20,'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85',1),
 (5,'Brown Butter Cookies','brown-butter-cookies','Chewy cookies with browned butter and dark chocolate.',600.00,30,'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=900&q=85',0),
-(6,'Seasonal Berry Tart','seasonal-berry-tart','Vanilla custard tart topped with seasonal berries.',1950.00,8,'https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=900&q=85',0);
+(6,'Seasonal Berry Tart','seasonal-berry-tart','Vanilla custard tart topped with seasonal berries.',1950.00,8,'https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=900&q=85',0),
+(1,'Pistachio Rose Layer Cake','pistachio-rose-layer-cake','Pistachio sponge, rose cream and a delicate roasted nut finish. Serves 8–10.',4200.00,7,'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85',1),
+(1,'Carrot Walnut Tea Cake','carrot-walnut-tea-cake','Moist spiced carrot cake with toasted walnuts and cream cheese frosting.',2400.00,9,'https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=900&q=85',0),
+(2,'Lemon Meringue Cupcakes','lemon-meringue-cupcakes','Bright lemon curd centre, soft vanilla crumb and toasted meringue.',1850.00,16,'https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=900&q=85',1),
+(2,'Red Velvet Cupcake Box','red-velvet-cupcake-box','Six cocoa-red cupcakes with smooth cream cheese frosting.',1750.00,14,'https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=900&q=85',0),
+(3,'Multigrain Seed Loaf','multigrain-seed-loaf','Hearty wholegrain loaf with sunflower, pumpkin and sesame seeds.',1100.00,15,'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85',0),
+(4,'Almond Custard Danish','almond-custard-danish','Laminated pastry filled with vanilla custard and toasted almonds.',920.00,11,'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85',0),
+(4,'Cinnamon Morning Rolls','cinnamon-morning-rolls','Soft spiral rolls with cinnamon sugar and a light vanilla glaze.',850.00,13,'https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=900&q=85',1),
+(5,'Sea Salt Chocolate Cookies','sea-salt-chocolate-cookies','Dark chocolate chunk cookies finished with flaky sea salt.',680.00,25,'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=900&q=85',1),
+(5,'Oat & Raisin Cookies','oat-raisin-cookies','Chewy rolled-oat cookies with plump raisins and warm spice.',540.00,22,'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=900&q=85',0),
+(6,'Chocolate Fudge Brownies','chocolate-fudge-brownies','Deep cocoa brownies with a soft centre and crisp top.',1250.00,18,'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=85',1),
+(6,'Strawberry Cheesecake Cups','strawberry-cheesecake-cups','Creamy baked cheesecake layered with strawberry compote.',1450.00,10,'https://images.unsplash.com/photo-1567171466295-4afa63d45416?auto=format&fit=crop&w=900&q=85',0);
+
+-- Demo-only customer logins use the reserved example.test domain and shared password DemoCustomer2026!.
+INSERT INTO users(name,email,phone,password_hash,role) VALUES
+('Ayesha Nizam','ayesha.nizam@example.test','+94 77 204 8193','$2y$12$s7MKaLzDAjdA7MZeTl6lZux9.Pj6wH.bTEugxRy6k69lTjEc5.vRq','customer'),
+('Kasun Silva','kasun.silva@example.test','+94 71 582 4601','$2y$12$s7MKaLzDAjdA7MZeTl6lZux9.Pj6wH.bTEugxRy6k69lTjEc5.vRq','customer'),
+('Nadeesha Perera','nadeesha.perera@example.test','+94 76 390 1274','$2y$12$s7MKaLzDAjdA7MZeTl6lZux9.Pj6wH.bTEugxRy6k69lTjEc5.vRq','customer'),
+('Maya Fernando','maya.fernando@example.test','+94 75 441 8062','$2y$12$s7MKaLzDAjdA7MZeTl6lZux9.Pj6wH.bTEugxRy6k69lTjEc5.vRq','customer'),
+('Rifka Majeed','rifka.majeed@example.test','+94 72 618 9350','$2y$12$s7MKaLzDAjdA7MZeTl6lZux9.Pj6wH.bTEugxRy6k69lTjEc5.vRq','customer');

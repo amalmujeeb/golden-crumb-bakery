@@ -1,6 +1,6 @@
 # Golden Crumb Online Bakery
 
-React and PHP REST API starter for the Golden Crumb bakery management system. The workspace began empty; this repository now contains the application foundation, normalized MySQL schema, API setup, and project documentation.
+React and PHP REST API for the Golden Crumb bakery management system.
 
 ## Requirements
 
@@ -20,8 +20,10 @@ React and PHP REST API starter for the Golden Crumb bakery management system. Th
 
 ## Current implementation
 
-The React application uses Bootstrap 5, React Router, Swiper and SweetAlert2. PHP exposes product listing, registration, login/logout, current-user, checkout and order-history endpoints. Checkout uses a database transaction, validates stock, decrements inventory and creates an invoice record. Invoice routes are role checked; PDF generation uses DOMPDF when installed by Composer.
+The React application uses Bootstrap 5, React Router, Swiper and SweetAlert2. Customers can register, browse and filter 17 live bakery products, inspect product details, manage a basket, place Cash on Delivery orders, manage their profile and password, view order history and download invoices. Admins have a role-protected dashboard for sales statistics, order status changes, product and category management, reports and customer account activation. Checkout uses a database transaction, validates stock, decrements inventory and creates an invoice record. Invoice routes are role checked; PDF generation uses DOMPDF.
 
-Email delivery is configured through PHPMailer and environment variables. SMTP is optional in local development; failures are logged server-side and do not undo a committed order.
+PHPMailer notification workflows are implemented for customer registration, order placement (with invoice PDF), order status updates and customer cancellations. The local `.env` still needs an SMTP host and app password before emails can be delivered; failures are stored in the notifications table and do not undo an order.
 
-See `docs/` for API, architecture, component integration, team contribution and integration test plans. No Git remote, member identities, SMTP credentials or third-party package installation were supplied, so no push, real email delivery or deployment is claimed.
+The database sample includes five demo customers with contact information. Their reserved `example.test` addresses cannot receive real mail; all five demo logins use `DemoCustomer2026!`.
+
+See `docs/` for API, architecture, component integration, team contribution and integration test plans. GitHub member identities and SMTP credentials were not supplied; no email delivery is claimed.
