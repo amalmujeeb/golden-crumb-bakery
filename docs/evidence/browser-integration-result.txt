@@ -1,0 +1,5 @@
+﻿MOBILE_METRICS={"viewport":402,"documentWidth":402,"bodyWidth":402,"heroHeadingWidth":346,"menuToggle":true,"products":17}
+NAVBAR={"expanded":"true","visible":true}
+SWIPER={"activeBefore":{"index":0,"autoplay":true},"afterNext":1,"afterAutoplay":2}
+SWEETALERT_DIALOG="Welcome back; email/password inputs; Sign in and Cancel buttons"
+INVALID_LOGIN_RESULT="Sign in failed; Email or password is incorrect; OK"

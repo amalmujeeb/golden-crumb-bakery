@@ -1,0 +1,6 @@
+Verification snapshot: 14 December 2026 (local workspace)
+Frontend production build: PASS (Vite transformed 143 modules and emitted dist assets).
+Frontend dev URL response: HTTP 200 at http://localhost:5176/.
+Products API response: HTTP 200 at http://localhost:8000/api/products.
+Browser interactive/visual checks: NOT RUN by this artifact generator; the workbook marks them explicitly.
+Final rebuild after UTF-8-preserving App.jsx reapplication: PASS; 143 modules transformed. Vite reports a 546 kB minified JS chunk warning for future performance optimization.

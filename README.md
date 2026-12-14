@@ -39,3 +39,9 @@ These five sample accounts are included for local demonstrations. They use reser
 Admin accounts are not seeded with a public default password. Create the admin locally using `docs/installation.md`; this keeps an admin password out of the public repository.
 
 See `docs/` for API, architecture, component integration, team contribution and integration test plans. GitHub member identities and SMTP credentials were not supplied; no email delivery is claimed.
+
+## OTS group presentation and evidence
+
+- `docs/Golden_Crumb_OTS_Group_Presentation_FINAL_20261214_v2.docx` — system overview, Bootstrap, Swiper, SweetAlert2 and Dompdf explanations, code locations, risks, speaker split, references and final-page module interaction diagram.
+- `docs/Golden_Crumb_OTS_Integration_Test_Cases_FINAL_20261214_v2.xlsx` — five test cases per component, combined integration cases, actual results, evidence references, statuses and defect report.
+- `docs/evidence/` — browser screenshots, browser/API smoke results and a reproducible Dompdf PDF smoke test.
