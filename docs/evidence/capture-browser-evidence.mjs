@@ -63,4 +63,56 @@ const loginError = await evaluate(`document.querySelector('.swal2-popup')?.inner
 console.log('INVALID_LOGIN_RESULT=' + JSON.stringify(loginError));
 const errorShot = await cdp('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
 await writeFile(new URL('./sweetalert-invalid-login.png', import.meta.url), Buffer.from(errorShot.result.data, 'base64'));
+
+await evaluate(`document.querySelector('.swal2-confirm')?.click()`);
+await new Promise(r => setTimeout(r, 250));
+await cdp('Page.navigate', { url: 'http://localhost:5176/' });
+await new Promise(r => setTimeout(r, 1600));
+await evaluate(`document.querySelectorAll('.category-chip')[4]?.click()`);
+await new Promise(r => setTimeout(r, 350));
+const categoryResult = await evaluate(`({selected:document.querySelector('.category-chip.active')?.innerText,slideCount:document.querySelectorAll('.swiper-slide').length,visibleProducts:[...document.querySelectorAll('.swiper-slide-active h3')].map(x=>x.innerText)})`);
+const categoryShot = await cdp('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
+await writeFile(new URL('./bootstrap-category-filter.png', import.meta.url), Buffer.from(categoryShot.result.data, 'base64'));
+console.log('CATEGORY_FILTER=' + JSON.stringify(categoryResult));
+
+await evaluate(`document.querySelectorAll('.swiper-pagination-bullet')[2]?.click()`);
+await new Promise(r => setTimeout(r, 400));
+const paginationIndex = await evaluate(`document.querySelector('.swiper')?.swiper?.activeIndex`);
+const paginationShot = await cdp('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
+await writeFile(new URL('./swiper-pagination.png', import.meta.url), Buffer.from(paginationShot.result.data, 'base64'));
+console.log('SWIPER_PAGINATION_INDEX=' + paginationIndex);
+
+await evaluate(`[...document.querySelectorAll('button')].find(b=>b.textContent.trim()==='Create account')?.click()`);
+await new Promise(r => setTimeout(r, 350));
+const signupText = await evaluate(`document.querySelector('.swal2-popup')?.innerText || 'Registration dialog not found'`);
+const signupShot = await cdp('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
+await writeFile(new URL('./sweetalert-signup.png', import.meta.url), Buffer.from(signupShot.result.data, 'base64'));
+console.log('SIGNUP_DIALOG=' + JSON.stringify(signupText));
+await evaluate(`document.querySelector('.swal2-cancel')?.click()`);
+await new Promise(r => setTimeout(r, 250));
+
+await evaluate(`document.querySelector('.swiper-button-next')?.click()`);
+await new Promise(r => setTimeout(r, 350));
+await evaluate(`document.querySelector('.btn-add')?.click()`);
+await new Promise(r => setTimeout(r, 300));
+await evaluate(`document.querySelector('.swal2-confirm')?.click()`);
+await new Promise(r => setTimeout(r, 250));
+await evaluate(`document.querySelector('a[href="/cart"]')?.click()`);
+await new Promise(r => setTimeout(r, 300));
+await evaluate(`document.querySelector('button[aria-label="Remove"]')?.click()`);
+await new Promise(r => setTimeout(r, 350));
+const removeConfirm = await evaluate(`document.querySelector('.swal2-popup')?.innerText || 'Remove confirmation not found'`);
+const removeShot = await cdp('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
+await writeFile(new URL('./sweetalert-remove-confirm.png', import.meta.url), Buffer.from(removeShot.result.data, 'base64'));
+await evaluate(`document.querySelector('.swal2-cancel')?.click()`);
+await new Promise(r => setTimeout(r, 350));
+const cartAfterCancel = await evaluate(`document.querySelectorAll('.cart-line').length`);
+console.log('REMOVE_CONFIRM=' + JSON.stringify({ dialog: removeConfirm, cartLinesAfterCancel: cartAfterCancel }));
+
+await cdp('Page.navigate', { url: 'http://localhost:5176/orders' });
+await new Promise(r => setTimeout(r, 500));
+const signedOutOrders = await evaluate(`document.body.innerText.includes('Sign in to view your orders')`);
+const ordersShot = await cdp('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
+await writeFile(new URL('./customer-orders-signed-out.png', import.meta.url), Buffer.from(ordersShot.result.data, 'base64'));
+console.log('SIGNED_OUT_ORDERS_GATE=' + signedOutOrders);
 ws.close();

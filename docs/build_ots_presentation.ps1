@@ -2,7 +2,7 @@
 trap { if($pres){$pres.Close()}; if($ppt){$ppt.Quit()}; throw $_ }
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $ev = Join-Path $PSScriptRoot 'evidence'
-$out = Join-Path $PSScriptRoot 'Golden_Crumb_OTS_Group_Presentation_FINAL.pptx'
+$out = Join-Path $PSScriptRoot 'Golden_Crumb_OTS_Group_Presentation_FINAL_20261214_v4.pptx'
 
 function Rgb([int]$r,[int]$g,[int]$b) { return [int]($r + 256*$g + 65536*$b) }
 $Cocoa = Rgb 48 34 29; $Brown = Rgb 101 70 56; $Gold = Rgb 198 163 106
@@ -143,8 +143,8 @@ Add-Text $s 48 379 425 22 'ADVANTAGES' 12 $Green $true
 Add-Text $s 48 402 425 54 'Reuses HTML templates; generates invoices inside the PHP app; easy download flow.' 14 $Cocoa
 Add-Text $s 48 461 425 22 'LIMITS + OTHER USES' 12 $Red $true
 Add-Text $s 48 484 425 24 'CSS subset/page breaks; memory cost. Used for receipts, statements and reports.' 13 $Cocoa
-Add-Card $s 520 125 382 228 'SMOKE TEST · PASS' 'Dompdf class loaded from Composer. Synthetic invoice rendered to A4 PDF.\n\nPDF signature: %PDF-\nOutput size: 2,466 bytes\n\nEvidence: docs/evidence/dompdf-smoke.pdf\nOfficial docs: dompdf.net/documentation' 15
-Add-Card $s 520 373 382 112 'REAL ORDER ROUTE' 'Authenticated order invoice download and cross-account access test remain pending; no real order/customer details were used.' 14
+Add-Card $s 520 125 382 228 'FRONTEND TEST FLOW' 'Customer opens My Orders → selects Download Invoice → PHP checks session and ownership → Dompdf renders saved invoice HTML → browser downloads PDF.\n\nThe workbook records UI steps and screenshot evidence.\nOfficial docs: dompdf.net/documentation' 15
+Add-Card $s 520 373 382 112 'CURRENT EVIDENCE' 'Signed-out My Orders gate: PASS. Real invoice download and PDF-to-order comparison: pending an existing demo order. Synthetic smoke PDF is supporting evidence only.' 14
 
 $s=New-Slide 'Member 4 · system integration' 'How the four OTS components work together' 'MEMBER 4 · FINAL MODULE INTERACTION DIAGRAM'
 Add-Text $s 42 102 876 27 'MAIN REQUEST FLOW' 13 $Brown $true 'center'
@@ -166,7 +166,7 @@ Add-Card $s 365 278 228 82 '2 · Dompdf' 'PHP turns invoice HTML into an A4 PDF.
 Add-Card $s 658 278 228 82 '3 · Download' 'PDF response is downloaded in the browser.' 14
 Add-Text $s 300 306 65 27 '→' 23 $Brown $true 'center'; Add-Text $s 593 306 65 27 '→' 23 $Brown $true 'center'
 Add-Text $s 48 382 865 23 'INTEGRATION CHECK SNAPSHOT' 12 $Brown $true
-Add-Text $s 48 411 865 72 'PASS  Bootstrap mobile layout · 17 Swiper slides/navigation/autoplay · SweetAlert2 invalid-login feedback · Dompdf synthetic PDF render\nPENDING  Touch swipe on a physical device · authenticated real-order PDF download · invoice authorization negative test' 14 $Cocoa
+Add-Text $s 48 411 865 72 'UI SCREENSHOTS  Bootstrap layout/filter · Swiper product cards · SweetAlert login/signup/error/remove · signed-out order gate\nPENDING  Manual touch swipe · real order invoice download and comparison (requires a demo order)' 14 $Cocoa
 Add-Text $s 48 482 865 18 'No public, audited global usage count is published for all four libraries; wider-use examples are descriptive, not invented statistics.' 10 $Muted
 
 $pres.SaveAs($out,24)

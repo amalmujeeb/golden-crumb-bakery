@@ -42,7 +42,7 @@ See `docs/` for API, architecture, component integration, team contribution and 
 
 ## OTS group presentation and evidence
 
-- `docs/Golden_Crumb_OTS_Group_Presentation_FINAL.pptx` — eight-slide deck, with two slides assigned to each of the four component owners; the final slide is the module interaction diagram.
-- `docs/Golden_Crumb_OTS_Group_Presentation_FINAL_20261214_v3.docx` — system overview, Bootstrap, Swiper, SweetAlert2 and Dompdf explanations, code locations, risks, speaker split, references and final-page module interaction diagram.
-- `docs/Golden_Crumb_OTS_Integration_Test_Cases_FINAL_20261214_v3.xlsx` — five test cases per component, using the sample workbook's column order, plus combined integration cases, actual results, evidence references, statuses and defect report.
-- `docs/evidence/` — browser screenshots, browser/API smoke results and a reproducible Dompdf PDF smoke test.
+- `docs/Golden_Crumb_OTS_Group_Presentation_FINAL_20261214_v4.pptx` — eight-slide deck, two slides per component owner, final module interaction diagram; Dompdf demo explains the customer UI path.
+- `docs/Golden_Crumb_OTS_Group_Presentation_FINAL_20261214_v4.docx` — system overview and OTS explanations, risks, speaker split, evidence instructions and final-page module interaction diagram.
+- `docs/Golden_Crumb_OTS_Integration_Test_Cases_FINAL_20261214_v4.xlsx` — five frontend-driven test cases per component, plus combined frontend integration cases, actual results, screenshot paths, honest pending statuses and defect report. Dompdf invoice download cases start at the customer order-history screen.
+- `docs/evidence/` — screenshots captured from the running frontend for Bootstrap, Swiper and SweetAlert2 flows, plus the signed-out order gate. The synthetic Dompdf PDF only demonstrates backend rendering; real invoice UI download remains pending until there is a demo order.

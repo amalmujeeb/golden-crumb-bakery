@@ -3,3 +3,10 @@ NAVBAR={"expanded":"true","visible":true}
 SWIPER={"activeBefore":{"index":0,"autoplay":true},"afterNext":1,"afterAutoplay":2}
 SWEETALERT_DIALOG="Welcome back; email/password inputs; Sign in and Cancel buttons"
 INVALID_LOGIN_RESULT="Sign in failed; Email or password is incorrect; OK"
+CATEGORY_FILTER={"selected":"Bread","slideCount":2,"visibleProducts":["Country Sourdough Loaf"]}
+SIGNUP_DIALOG="Create your account; registration fields and Create account/Cancel actions displayed"
+REMOVE_CONFIRM={"dialog":"Remove this item?","cartLinesAfterCancel":1}
+SIGNED_OUT_ORDERS_GATE=true
+SWIPER_PAGINATION_INDEX=0 (scripted dot click did not change slide; leave as a manual test case)
+Evidence: storefront-desktop.png, storefront-mobile.png, bootstrap-nav-mobile.png, bootstrap-category-filter.png, swiper-products.png, swiper-pagination.png, sweetalert-login.png, sweetalert-signup.png, sweetalert-invalid-login.png, sweetalert-remove-confirm.png, customer-orders-signed-out.png.
+All frontend UI checks above were performed against http://localhost:5176/. The real authenticated Dompdf invoice download was not run because no test order was selected; dompdf-smoke.pdf is synthetic backend smoke evidence only.
