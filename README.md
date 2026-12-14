@@ -42,6 +42,7 @@ See `docs/` for API, architecture, component integration, team contribution and 
 
 ## OTS group presentation and evidence
 
-- `docs/Golden_Crumb_OTS_Group_Presentation_FINAL_20261214_v2.docx` — system overview, Bootstrap, Swiper, SweetAlert2 and Dompdf explanations, code locations, risks, speaker split, references and final-page module interaction diagram.
-- `docs/Golden_Crumb_OTS_Integration_Test_Cases_FINAL_20261214_v2.xlsx` — five test cases per component, combined integration cases, actual results, evidence references, statuses and defect report.
+- `docs/Golden_Crumb_OTS_Group_Presentation_FINAL.pptx` — eight-slide deck, with two slides assigned to each of the four component owners; the final slide is the module interaction diagram.
+- `docs/Golden_Crumb_OTS_Group_Presentation_FINAL_20261214_v3.docx` — system overview, Bootstrap, Swiper, SweetAlert2 and Dompdf explanations, code locations, risks, speaker split, references and final-page module interaction diagram.
+- `docs/Golden_Crumb_OTS_Integration_Test_Cases_FINAL_20261214_v3.xlsx` — five test cases per component, using the sample workbook's column order, plus combined integration cases, actual results, evidence references, statuses and defect report.
 - `docs/evidence/` — browser screenshots, browser/API smoke results and a reproducible Dompdf PDF smoke test.

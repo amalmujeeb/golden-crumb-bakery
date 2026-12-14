@@ -1,0 +1,42 @@
+/* Readability pass: raise the small supporting text across the storefront and admin UI. */
+body { font-size: 16px; }
+.eyebrow { font-size: 12px; }
+.brand small { font-size: 10px; }
+.navbar .nav-link { font-size: 15px; }
+.btn-basket, .btn-add, .btn-outline-brown, .btn-gold { font-size: 15px; }
+.hero p { font-size: 17px; }
+.product-card .eyebrow { font-size: 12px; }
+.product-card h3 { font-size: 22px; }
+.product-card p { font-size: 15px; line-height: 1.6; }
+.stock { font-size: 12px; }
+.search, .form-control, .form-select { font-size: 15px; }
+.table th { font-size: 12px; }
+.table td { font-size: 15px; }
+.alert { font-size: 15px; }
+.page-section h1 { font-size: clamp(38px, 5vw, 48px); }
+
+.admin-rail { font-size: 15px; }
+.admin-nav button, .admin-rail-foot { font-size: 14px; }
+.admin-rail-label, .stat-label { font-size: 13px; }
+.panel-heading .eyebrow { font-size: 12px; }
+.admin-table th { font-size: 12px; }
+.admin-table td { font-size: 14px; }
+.admin-table td small { font-size: 12px; }
+.status-pill, .soft-tag, .admin-count { font-size: 12px; }
+.status-select, .customer-search { font-size: 14px; }
+.text-button { font-size: 13px; }
+.seller-row { font-size: 14px; }
+.seller-rank, .seller-row b { font-size: 12px; }
+.seller-row small { font-size: 12px; }
+.admin-empty, .admin-loading { font-size: 14px; }
+.gc-form-grid label { font-size: 13px; }
+.gc-form-grid .swal2-input, .gc-form-grid .swal2-textarea { font-size: 15px; }
+
+.account-heading p, .account-note > p { font-size: 15px; }
+.account-stats span { font-size: 13px; }
+.account-panel .form-label { font-size: 14px; }
+.account-panel .form-control { font-size: 15px; }
+@media (max-width: 700px) {
+  .account-stats span { font-size: 11px; }
+  .account-stats strong { font-size: 16px; }
+}

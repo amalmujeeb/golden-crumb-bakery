@@ -1,4 +1,5 @@
 ﻿DOMPDF_CLASS=available
 PDF_SIGNATURE=%PDF-
-PDF_BYTES=1340
+PDF_BYTES=2466
 RESULT=PASS
+Synthetic invoice only; no customer or real-order data.

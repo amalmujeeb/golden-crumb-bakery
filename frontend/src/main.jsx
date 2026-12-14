@@ -12,5 +12,6 @@ import './admin.css';
 import './admin-extra.css';
 import './customer-shop.css';
 import './customer-account.css';
+import './readability.css';
 import App from './App.jsx';
 createRoot(document.getElementById('root')).render(<React.StrictMode><BrowserRouter><App/></BrowserRouter></React.StrictMode>);

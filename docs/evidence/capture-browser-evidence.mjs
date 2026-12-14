@@ -17,6 +17,15 @@ const cdp = (method, params = {}) => new Promise(resolve => {
 const evaluate = async expression => (await cdp('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true })).result.result.value;
 
 await cdp('Page.enable');
+await cdp('Emulation.setDeviceMetricsOverride', { width: 1365, height: 900, deviceScaleFactor: 1, mobile: false });
+await cdp('Page.reload', { ignoreCache: true });
+await new Promise(r => setTimeout(r, 1500));
+const desktopShot = await cdp('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
+await writeFile(new URL('./storefront-desktop.png', import.meta.url), Buffer.from(desktopShot.result.data, 'base64'));
+await evaluate(`document.querySelector('#products')?.scrollIntoView({block:'start'})`);
+await new Promise(r => setTimeout(r, 600));
+const swiperShot = await cdp('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
+await writeFile(new URL('./swiper-products.png', import.meta.url), Buffer.from(swiperShot.result.data, 'base64'));
 await cdp('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
 await cdp('Page.reload', { ignoreCache: true });
 await new Promise(r => setTimeout(r, 2200));
